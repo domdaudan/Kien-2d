@@ -1,0 +1,38 @@
+{
+  "negative": "3d, 3d render, cgi, realistic, photorealistic, semi-realistic, realistic proportions, gradient, soft shading, glossy, depth of field, lowres, bad anatomy, bad hands, extra fingers, extra limbs, deformed, blurry, watermark, signature, text, logo, cropped, worst quality, low quality, nsfw",
+  "styles": {
+    "flat": {
+      "name": "Nét đậm, màu phẳng",
+      "fits": "nhiều chủ đề, drama, dễ tách lớp",
+      "prompt": "flat color, flat design, vector art, thick outlines, bold lineart, no shading, simple shapes, cartoon, 2d, masterpiece, high score",
+      "scene": "flat color background, vector art, thin clean lines, limited pastel palette, no shading, simple shapes, 2d, masterpiece, high score"
+    },
+    "webtoon": {
+      "name": "Webtoon",
+      "fits": "drama nhẹ nhàng, tình cảm",
+      "prompt": "webtoon, korean manhwa style, flat colors, clean lineart, minimal shading, 2d illustration, masterpiece, high score",
+      "scene": "vector art background, flat solid colors, very thin uniform outlines, clean sharp edges, smooth plain surfaces, simple furniture, uncluttered, natural everyday colors, 2d cartoon background, masterpiece, high score",
+      "scene_negative_extra": "thick lines, bold outlines, ink, sketch, hatching, line art texture, comic, manga, wood grain, many books, clutter, wide angle, fisheye, dramatic perspective, pastel, pink, purple, candy colors, oversaturated"
+    },
+    "chibi": {
+      "name": "Chibi đầu to",
+      "fits": "hài, video giải thích, nội dung vui",
+      "prompt": "chibi, super deformed, big head, small body, flat color, thick outlines, cute, 2d, masterpiece, high score",
+      "scene": "cute cartoon background, rounded simple shapes, bright pastel colors, flat color, soft outlines, 2d, masterpiece, high score"
+    },
+    "book": {
+      "name": "Sách tranh",
+      "fits": "truyện kể, thiếu nhi",
+      "prompt": "children's book illustration, picture book, hand-drawn, crayon texture, flat color, simple shapes, 2d, masterpiece, high score",
+      "scene": "children's book illustration background, picture book, hand-drawn, watercolor and crayon texture, soft colors, 2d, masterpiece, high score"
+    },
+    "doll": {
+      "name": "Rối giấy đầu to",
+      "fits": "phim nhiều tập, drama đời thực, chuyện hài; kiểu hoạt hình rối cắt ghép",
+      "prompt": "anime style, korean webtoon, slightly big head, cute face, large beautiful detailed eyes, detailed colored iris, pupils, eyelashes, thin clean black lineart, flat cel shading, soft colors, 2d, masterpiece, high score, great score",
+      "scene": "flat vector background art, 2d cartoon background, simple clean shapes, muted soft colors, thin outlines, few details, empty space in the center, no shading, masterpiece, high score",
+      "negative_extra": "empty eyes, blank eyes, white eyes, no pupils, hollow eyes, creepy, ugly, thick outlines, deformed hands, mutated, chibi, super deformed, floating hair, messy hair, very long hair, abstract background, colorful background, swirls, paint splatter"
+    }
+  },
+  "scene_negative": "1girl, 1boy, person, people, human, character, 3d, 3d render, cgi, realistic, photorealistic, semi-realistic, realistic proportions, gradient, soft shading, glossy, depth of field, lowres, bad anatomy, bad hands, extra fingers, extra limbs, deformed, blurry, watermark, signature, text, logo, sign, cropped, worst quality, low quality, nsfw"
+}

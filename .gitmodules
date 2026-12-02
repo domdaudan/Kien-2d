@@ -1,0 +1,3 @@
+[submodule "VoiceStudio"]
+	path = VoiceStudio
+	url = https://github.com/debpalash/VoiceStudio.git

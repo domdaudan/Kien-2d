@@ -1,0 +1,53 @@
+{
+  "name": "kien-2d-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Animated videos on any topic: projects live in ../projects, the pipeline in scripts/.",
+  "scripts": {
+    "studio": "remotion studio src/index.ts --port 3430",
+    "typecheck": "tsc --noEmit",
+    "doctor": "../.venv/bin/python scripts/doctor.py",
+    "new": "../.venv/bin/python scripts/new_project.py",
+    "check": "../.venv/bin/python scripts/check_script.py",
+    "voice": "../.venv/bin/python scripts/voice.py",
+    "motion": "../.venv/bin/python scripts/motiongrid.py",
+    "plan": "../.venv/bin/python scripts/plan.py",
+    "stills": "node scripts/stills.mjs",
+    "board": "../.venv/bin/python scripts/board.py",
+    "sfx": "../.venv/bin/python scripts/sfx.py",
+    "mix": "../.venv/bin/python scripts/mixcheck.py",
+    "master": "../.venv/bin/python scripts/master.py",
+    "art": "../.venv/bin/python scripts/gen_art.py",
+    "paint": "../.venv/bin/python scripts/paint_bg.py",
+    "comfy": "cd ../tools/ComfyUI && .venv/bin/python main.py --listen 127.0.0.1 --port 8188 --disable-auto-launch --preview-method none",
+    "setup": "bash scripts/setup.sh",
+    "approve": "../.venv/bin/python scripts/approve.py",
+    "faces": "../.venv/bin/python scripts/expressions.py",
+    "prep": "../.venv/bin/python scripts/prep_character.py",
+    "redraw": "../.venv/bin/python scripts/redraw.py",
+    "pose": "../.venv/bin/python scripts/pose.py",
+    "cutout": "../.venv/bin/python scripts/cutout.py",
+    "swing": "../.venv/bin/python scripts/swing.py",
+    "guide": "../.venv/bin/python scripts/street_guide.py",
+    "signs": "../.venv/bin/python scripts/signs.py",
+    "direct": "../.venv/bin/python scripts/direct.py",
+    "ground": "../.venv/bin/python scripts/ground_guide.py",
+    "cards": "../.venv/bin/python scripts/cards.py"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.530",
+    "@remotion/cli": "4.0.530",
+    "@remotion/fonts": "4.0.530",
+    "@remotion/google-fonts": "4.0.530",
+    "@remotion/noise": "4.0.530",
+    "@remotion/renderer": "4.0.530",
+    "perfect-freehand": "1.2.3",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "remotion": "4.0.530"
+  },
+  "devDependencies": {
+    "@types/react": "19.0.0",
+    "typescript": "5.8.2"
+  }
+}

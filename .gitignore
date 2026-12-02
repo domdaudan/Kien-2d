@@ -1,0 +1,14 @@
+# secrets
+.env
+.env.*
+!.env.example
+# installed or regenerated
+node_modules/
+.venv
+__pycache__/
+*.pyc
+.remotion/
+studio/out/
+/tools
+# system
+.DS_Store

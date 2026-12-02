@@ -1,0 +1,14 @@
+{
+  "forms": [
+    "drama",
+    "slice-of-life",
+    "comedy",
+    "explainer",
+    "documentary",
+    "list",
+    "story",
+    "brand",
+    "what-if",
+    "custom"
+  ]
+}

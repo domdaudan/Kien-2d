@@ -1,0 +1,206 @@
+{
+ "glitch": {
+  "prompt": "a short digital glitch, an electric buzz and crackle flickering like an unstable hologram",
+  "seconds": 1.5
+ },
+ "drone_hit": {
+  "prompt": "a dark ominous low drone hit, deep cinematic horror sting",
+  "seconds": 2.6
+ },
+ "title_boom": {
+  "prompt": "a cinematic whoosh rising into a deep boom impact",
+  "seconds": 1.6
+ },
+ "rewind": {
+  "prompt": "a VHS tape rewinding fast, high whirring tape squeal with mechanical hum",
+  "seconds": 1.6
+ },
+ "room_tone": {
+  "prompt": "quiet indoor room tone in the evening, faint distant city hum, no voices",
+  "seconds": 12.5
+ },
+ "class_murmur": {
+  "prompt": "a quiet classroom murmur, kids whispering, chairs shuffling",
+  "seconds": 2.0
+ },
+ "counter_tick": {
+  "prompt": "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+  "seconds": 1.6
+ },
+ "gasp": {
+  "prompt": "two young people gasping in surprise at the same moment, cartoon, short",
+  "seconds": 0.8
+ },
+ "sparkle": {
+  "prompt": "a short bright magical sparkle twinkle, cartoon",
+  "seconds": 0.8
+ },
+ "rain_heavy": {
+  "prompt": "steady heavy rain falling on a stone courtyard and leaves, no thunder, no voices",
+  "seconds": 9.0
+ },
+ "campus_day": {
+  "prompt": "a sunny university campus in the morning, birds chirping, distant students chatting, no clear words",
+  "seconds": 8.0
+ },
+ "lie_sting": {
+  "prompt": "a sharp eerie red alarm glitch sting, distorted digital crackle with a low hum, short",
+  "seconds": 0.9
+ },
+ "coin_flip": {
+  "prompt": "a metal coin flicked into the air spinning with a ring, then caught in a hand",
+  "seconds": 1.2
+ },
+ "heartbeat": {
+  "prompt": "a slow heavy heartbeat, two thumps, close and muffled",
+  "seconds": 1.6
+ },
+ "phone_drop": {
+  "prompt": "a smartphone dropped onto wet stone, a hard crack of the glass screen",
+  "seconds": 0.7
+ },
+ "footsteps_run": {
+  "prompt": "a girl running quickly on a tiled school corridor in sneakers",
+  "seconds": 2.0
+ },
+ "thunder_far": {
+  "prompt": "a distant low rumble of thunder rolling, soft",
+  "seconds": 3.0
+ },
+ "music_love": {
+  "prompt": "soft romantic piano with light strings, tender and bittersweet young love, gentle, 80 bpm, no vocals",
+  "seconds": 24.0
+ },
+ "music_dark": {
+  "prompt": "slow sad piano with a low cello drone, heartbreak and betrayal, tense and emotional, no vocals",
+  "seconds": 16.0
+ },
+ "pop": {
+  "prompt": "a cartoon speech bubble pop, short and bright",
+  "seconds": 0.5
+ },
+ "rewind_start": {
+  "prompt": "a quick reverse swoosh, like a sound being sucked backwards",
+  "seconds": 0.7
+ },
+ "paste_pop": {
+  "prompt": "a bright magical pop as an object appears out of thin air, a soft shimmering whoosh into a pop",
+  "seconds": 0.7
+ },
+ "phone_buzz": {
+  "prompt": "a smartphone vibrating twice on a wooden desk, short buzz buzz",
+  "seconds": 0.9
+ },
+ "cat_chirp": {
+  "prompt": "a cat making a short curious chirp meow",
+  "seconds": 0.6
+ },
+ "bulb_pop": {
+  "prompt": "a small light bulb popping out, a tiny glass tink and fizz",
+  "seconds": 0.5
+ },
+ "roof_wind": {
+  "prompt": "a gentle evening breeze on a city rooftop, distant traffic",
+  "seconds": 7.0
+ },
+ "music": {
+  "prompt": "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+  "seconds": 17.0
+ },
+ "select_draw": {
+  "prompt": "a quick digital selection sound, a soft rising electronic shimmer as a box is drawn on screen, short",
+  "seconds": 0.6
+ },
+ "copy_click": {
+  "prompt": "a crisp satisfying computer copy click with a tiny soft digital chime, short",
+  "seconds": 0.5
+ },
+ "paper_land": {
+  "prompt": "a thick stack of paper sheets dropped flat on a wooden desk, a soft slap and rustle",
+  "seconds": 0.7
+ },
+ "gulp": {
+  "prompt": "a nervous cartoon gulp, short",
+  "seconds": 0.5
+ },
+ "cookie_crunch": {
+  "prompt": "one crunchy bite into a chocolate chip cookie, close up",
+  "seconds": 0.6
+ },
+ "power_hum": {
+  "prompt": "a deep electrical power grid hum swelling louder, transformers buzzing, rising",
+  "seconds": 3.0
+ },
+ "power_down": {
+  "prompt": "a whole city losing power, a deep electrical power-down whine dropping in pitch into silence",
+  "seconds": 2.5
+ },
+ "switch_off": {
+  "prompt": "a heavy electrical breaker switching off with a dull clunk",
+  "seconds": 0.5
+ },
+ "clink": {
+  "prompt": "a ceramic coffee mug knocked by a hand on a wooden desk, short clink and scrape",
+  "seconds": 0.7
+ },
+ "fall_whoosh": {
+  "prompt": "a small object falling fast through the air, short soft whoosh",
+  "seconds": 0.6
+ },
+ "shatter": {
+  "prompt": "a ceramic coffee mug smashing on a wooden floor, shards scattering and liquid splash",
+  "seconds": 1.3
+ },
+ "catch": {
+  "prompt": "a hand catching a ceramic mug mid-air, soft slap and thud",
+  "seconds": 0.5
+ },
+ "step": {
+  "prompt": "a single sneaker footstep on a wooden stair, close",
+  "seconds": 0.5
+ },
+ "cat_yowl": {
+  "prompt": "an angry cat yowl and hiss, short and startled",
+  "seconds": 0.9
+ },
+ "tumble": {
+  "prompt": "a cartoon character tumbling down wooden stairs, a quick series of bumps and thuds",
+  "seconds": 1.3
+ },
+ "land": {
+  "prompt": "a heavy body landing flat on a wooden floor, cartoon thud",
+  "seconds": 0.6
+ },
+ "dizzy": {
+  "prompt": "cartoon dizzy birds tweeting in a circle after a bonk",
+  "seconds": 1.4
+ },
+ "big_step": {
+  "prompt": "a cartoon exaggerated careful tiptoe step, light airy whoosh",
+  "seconds": 0.7
+ },
+ "buzzer": {
+  "prompt": "a game show wrong answer buzzer, short",
+  "seconds": 0.8
+ },
+ "laugh": {
+  "prompt": "a small classroom of kids bursting out laughing",
+  "seconds": 1.6
+ },
+ "ding": {
+  "prompt": "a correct answer ding, bright bell chime",
+  "seconds": 0.8
+ },
+ "shades": {
+  "prompt": "cool sunglasses sliding on with a swoosh and a bright metallic glint",
+  "seconds": 0.9
+ },
+ "clock_back": {
+  "prompt": "a clock ticking very fast then spinning backwards, mechanical ratchet whirr",
+  "seconds": 1.6
+ },
+ "crack": {
+  "prompt": "glass cracking sharply, the crack spreading across a pane",
+  "seconds": 1.1
+ }
+}
