@@ -29,6 +29,29 @@ Dạng **đi phố cần ComfyUI** để vẽ nhân vật và phối cảnh, nê
 (submodule), thư viện Node, hai môi trường Python, rồi tải model giọng và nhận chữ. Cuối cùng nó chạy `npm run doctor` để kiểm
 tra. Cài lỡ dở thì chạy lại: cái gì đã có sẽ được bỏ qua.
 
+## Nhờ Claude cài và làm cùng
+
+Trên máy mới, mở Claude Code ở một thư mục trống rồi dán đoạn này:
+
+```text
+Cài xưởng phim hoạt hình Kien-2d (https://github.com/domdaudan/Kien-2d) trên máy này, rồi cùng tôi làm tập đầu tiên.
+
+1. Kiểm tra máy có git, Node.js 20+, ffmpeg, uv và Google Chrome. Thiếu cái nào thì báo tôi và hỏi trước khi cài
+   (macOS dùng Homebrew).
+2. Clone: git clone --recursive https://github.com/domdaudan/Kien-2d.git, rồi vào thư mục Kien-2d.
+3. Hỏi tôi làm dạng nào:
+   - "đi phố": khổ ngang, AI vẽ nhân vật và phối cảnh, cần ComfyUI, khoảng 15 GB. Cài bằng ./cai-dat.sh
+   - "chibi 3D": khổ dọc, toàn bộ bằng code, khoảng 5 GB. Cài bằng ./cai-dat.sh --khong-ve
+   Cài mất khá lâu: chạy nền và báo tôi tiến độ. Nếu lỗi, đọc log, tìm nguyên nhân, sửa rồi chạy lại
+   (phần đã cài sẽ được bỏ qua).
+4. Trong studio/, chạy npm run doctor cho tới khi không còn lỗi. Dòng "note" thì không sao.
+5. Đọc AGENTS.md và hướng dẫn của dạng đã chọn trong studio/docs/, rồi hỏi ý tưởng cho tập đầu tiên. Làm theo
+   AGENTS.md: dừng chờ tôi duyệt kịch bản, storyboard và bản cuối, không duyệt thay tôi.
+
+Trả lời bằng tiếng Việt. Không ghi key hay file .env thay tôi.
+```
+Lần sau thì mở Claude Code ngay trong thư mục `Kien-2d`: trợ lý tự đọc `CLAUDE.md` và `AGENTS.md`, nên chỉ cần nói ý tưởng.
+
 ## Bắt đầu nhanh
 
 ```bash
